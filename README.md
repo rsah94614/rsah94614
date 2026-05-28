@@ -107,19 +107,9 @@ Browser-based PDF editing tool with a rich feature set.
 
 ---
 
-## 📜 Certifications
-
-- 🏅 **Deloitte** — Data Analytics Job Simulation
-- 🏅 **YBI Foundation** — AI & Data Skills Program
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rsah94614&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsah94614&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rsah94614&theme=tokyonight&hide_border=true" />
 
@@ -130,8 +120,6 @@ Browser-based PDF editing tool with a rich feature set.
 ## 📬 Get In Touch
 
 <div align="center">
-
-📧 rsah94614@gmail.com &nbsp;|&nbsp; 📱 +91 9101396253 &nbsp;|&nbsp; 📍 Guwahati, Assam
 
 [![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-sah-0a1331255/)
 
