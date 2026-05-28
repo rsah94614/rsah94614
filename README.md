@@ -12,11 +12,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech CSE student** at **Gauhati University** (2022–2026), based in **Guwahati, Assam**. I build full-stack web applications with a focus on clean architecture, real-world usability, and scalable design.
+I'm a **B.Tech CSE student** at **Gauhati University** (2022–2026). I build full-stack web applications and currently learing app development.
 
 I've interned at **HDFC Bank** and **YBI Foundation**, working on everything from employee recognition systems to machine learning models. I love combining practical engineering with a good user experience.
 
-- 🏗️ Currently building with **Next.js**, **FastAPI**, and **PostgreSQL**
+- 🏗️ Currently building with **Next.js**, **React Native Expo**, and **PostgreSQL**
 - 🤖 Exploring **Machine Learning**, **microservices**, and **containerized deployments**
 - 📊 Certified in **Data Analytics** (Deloitte) and **AI & Data Skills** (YBI Foundation)
 - 📍 Guwahati, Assam, India
@@ -104,22 +104,6 @@ Browser-based PDF editing tool with a rich feature set.
 - Add/edit text, insert images, manage pages, draw, and sign — all in-browser
 - Live preview of edits with instant PDF download
 - **Stack:** React + Vite, Tailwind CSS, Express.js, MongoDB, pdf-lib
-
-### 🔍 [AI Code Reviewer](https://github.com/rsah94614/code-reviewer)
-AI-powered tool that gives instant structured feedback on code snippets.
-- Clean frontend + backend separation for extensibility
-- **Stack:** React, Node.js, Express.js
-
----
-
-## 🎓 Education
-
-| Degree | Institution | Year | Score |
-|--------|-------------|------|-------|
-| B.Tech — Computer Science & Engineering | Gauhati University | 2022 – 2026 | SGPA: 6.9 |
-| Senior Secondary (Class XII) | Army Public School, Narangi | 2020 – 2022 | 81.8% |
-
-**Relevant Coursework:** Data Structures · Algorithms · Operating Systems · DBMS · Computer Networking · COA
 
 ---
 
